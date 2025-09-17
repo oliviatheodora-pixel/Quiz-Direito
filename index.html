@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quiz de Direito - Moderno e Responsivo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section id="start-screen" class="screen active">
+      <h1>Quiz de Estudo em Direito</h1>
+      <p>Escolha o nível de dificuldade:</p>
+      <select id="level-select" aria-label="Selecione o nível de dificuldade">
+        <option value="facil">Fácil</option>
+        <option value="medio">Médio</option>
+        <option value="dificil">Difícil</option>
+      </select>
+      <button id="start-btn" class="btn-primary">Iniciar Quiz</button>
+    </section>
+
+    <section id="quiz-screen" class="screen hidden" aria-live="polite" aria-atomic="true">
+      <h2 id="question" class="question-text"></h2>
+      <div id="options" class="options"></div>
+      <div id="feedback" class="feedback hidden" role="alert"></div>
+      <button id="next-btn" class="btn-primary hidden">Próxima Pergunta</button>
+    </section>
+
+    <section id="result-screen" class="screen hidden">
+      <h2>Resultado</h2>
+      <p id="score" class="score-text"></p>
+      <button id="restart-btn" class="btn-primary">Reiniciar Quiz</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
